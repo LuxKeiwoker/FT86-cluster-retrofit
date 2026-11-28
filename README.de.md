@@ -8,7 +8,7 @@ Eine Anleitung zum Nachrüsten des Kombiinstruments aus einem 2017+ GT86/BRZ in 
 
 Komplette Anleitung zum Nachrüsten eines **2017+ Facelift-Kombiinstruments** (mit 4,2"-Farb-LCD) in einen **Vorfacelift-GT86 (getestet an einem 2013er EU-Modell, Keyless / Startknopf)** – inklusive optionaler Kilometerstand-Anpassung per `CH341A/B`, Lösung für die dauerhafte TPMS-Warnleuchte und Anbindung der Display-Steuerung.
 
-<!-- ![Eingebauter 2017+ Facelift-Tacho](images/cluster_installed_result.jpg) -->
+![Eingebauter 2017+ Facelift-Tacho](images/cluster_installed_result.jpg)
 
 > [!CAUTION]
 > **Haftungsausschluss (Disclaimer):** Ich übernehme keinerlei Verantwortung, Haftung oder Garantie dafür, dass diese Anleitung bei deinem Fahrzeug funktioniert oder frei von Fehlern ist. Ich teile hier lediglich das, was ich bei meinem eigenen Umbau selbst gelernt habe. Alle Arbeiten an Fahrzeug und Elektronik erfolgen vollständig auf eigene Gefahr.
@@ -53,7 +53,7 @@ Komplette Anleitung zum Nachrüsten eines **2017+ Facelift-Kombiinstruments** (m
   - `CH341PAR`-Treiber (`CH341WDM.INF`)
   - **NeoProgrammer** (z. B. v2.2.0.10 – unterstützt das Microwire-Protokoll nativ; die alte chinesische Standard-CH341A-Software unterstützt *kein* Microwire)
 
-<!-- ![Benötigte Programmer-Hardware](images/hardware_tools.jpg) -->
+[Benötigte Programmer-Hardware](images/hardware_tools.jpg)
 
 **Optional für TPMS & Display-Steuerung:**
 - Schwarzes Isolierband und/oder ein kleines Stück lichtdichten schwarzen Moosgummi (für Fahrzeuge ohne werkseitiges TPMS)
@@ -73,7 +73,7 @@ Komplette Anleitung zum Nachrüsten eines **2017+ Facelift-Kombiinstruments** (m
 3. Auf der Vorderseite der Platine befindet sich unterhalb des LCD-Displays und direkt unter dem großen quadratischen Hauptprozessor (`MB91F058BS`) der 8-Pin-EEPROM **`IC6`** mit der Aufschrift **`S93C86`**.
 4. Ein **kleiner weißer Siebdruckpunkt** neben/unter der Beschriftung `IC6` markiert **Pin 1 (`CS`)**. Genau auf dieses Beinchen muss später die **rote Ader** des SOIC8-Clips.
 
-<!-- ![Position von IC6 (S93C86) und Pin-1-Markierung](images/pcb_ic6_pin1.jpg) -->
+[Position von IC6 (S93C86) und Pin-1-Markierung](images/pcb_ic6_pin1.jpg)
 
 ### B. Verkabelung / Pin-Mapping (CH341A/B ↔ S93C86)
 
@@ -111,7 +111,7 @@ fc.exe /b .\Tacho_1.bin .\Tacho_2.bin
 *(Hinweis: In der PowerShell muss `fc.exe` inkl. `.exe` geschrieben werden, da `fc` dort intern für `Format-Custom` reserviert ist.)*
 Nur weitermachen, wenn **`FC: Keine Unterschiede gefunden`** erscheint.
 
-<!-- ![Aufgesetzter SOIC8-Clip auf IC6](images/clip_attached_ic6.jpg) -->
+[Aufgesetzter SOIC8-Clip auf IC6](images/clip_attached_ic6.jpg)
 <!-- ![NeoProgrammer Einstellungen und Dump](images/neoprogrammer_settings.png) -->
 
 ### D. Kilometerstand berechnen & sicher patchen
