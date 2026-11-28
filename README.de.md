@@ -43,7 +43,7 @@ Komplette Anleitung zum Nachrüsten eines **2017+ Facelift-Kombiinstruments** (m
 ## 2. Benötigte Teile & Software
 
 **Für den reinen Umbau:**
-- 1× **2017+ Facelift-Spendertacho** (passend zu Getriebeart MT/AT und Einheiten km/h bzw. mph)
+- 1× **2017+ Facelift-Spendertacho** passend zu Getriebeart MT/AT und Einheiten km/h bzw. mph (Teilenummer EU/MT = 85003CA520)
 
 **Optional für die Kilometerstand-Anpassung (ca. 15–20 €):**
 - **CH341A** oder **CH341B** USB-Programmer *(der `CH341B` ist der offizielle Nachfolger mit identischer Pinbelegung und denselben Treibern)*
