@@ -8,7 +8,7 @@ A guide on how to retrofit the instrument cluster from a 2017+ GT86/BRZ into a p
 
 Complete guide for retrofitting a **2017+ facelift instrument cluster** (with the 4.2" color LCD) into a **pre-facelift GT86 (tested on a 2013 EU model, Push-Button Start)** – including optional odometer mileage correction via `CH341A/B`, solving the permanent TPMS light, and wiring the LCD menu controls.
 
-<!-- ![Installed 2017+ facelift cluster](images/cluster_installed_result.jpg) -->
+[Installed 2017+ facelift cluster](images/cluster_installed_result.jpg)
 
 > [!CAUTION]
 > **Disclaimer:** I assume no responsibility or liability for any damage to your vehicle, instrument cluster, or electronics, and I give no guarantee that this guide will work for your specific setup. I am simply sharing what I learned during my own retrofit. Perform any work on your car or electronics entirely at your own risk.
@@ -53,7 +53,7 @@ Complete guide for retrofitting a **2017+ facelift instrument cluster** (with th
   - `CH341PAR` driver (`CH341WDM.INF`)
   - **NeoProgrammer** (e.g., v2.2.0.10 – natively supports the Microwire protocol; the legacy Chinese CH341A software does *not* support Microwire)
 
-<!-- ![Required programmer hardware](images/hardware_tools.jpg) -->
+[Required programmer hardware](images/hardware_tools.jpg)
 
 **Optional for TPMS & LCD controls:**
 - Black electrical tape and/or a small piece of light-blocking black foam (for non-TPMS cars)
@@ -73,7 +73,7 @@ Complete guide for retrofitting a **2017+ facelift instrument cluster** (with th
 3. On the front side of the PCB, under the LCD display and just below the large square main MCU (`MB91F058BS`), locate the 8-pin EEPROM labeled **`IC6`** with chip marking **`S93C86`**.
 4. A **small white silkscreen dot** next to/below the `IC6` label marks **Pin 1 (`CS`)**. The **red stripe wire** of your SOIC8 clip must go on this pin.
 
-<!-- ![IC6 (S93C86) location and Pin 1 marking on PCB](images/pcb_ic6_pin1.jpg) -->
+[IC6 (S93C86) location and Pin 1 marking on PCB](images/pcb_ic6_pin1.jpg)
 
 ### B. Wiring / Pinout Mapping (CH341A/B ↔ S93C86)
 
@@ -111,7 +111,7 @@ fc.exe /b .\Cluster_1.bin .\Cluster_2.bin
 *(Note: Use `fc.exe` including `.exe` in PowerShell, as plain `fc` is aliased to `Format-Custom`.)*
 Only proceed if it returns **`FC: no differences encountered`**.
 
-<!-- ![SOIC8 clip attached to IC6](images/clip_attached_ic6.jpg) -->
+![SOIC8 clip attached to IC6](images/clip_attached_ic6.jpg)
 <!-- ![NeoProgrammer chip settings and dump](images/neoprogrammer_settings.png) -->
 
 ### D. Calculating & Safely Patching the Mileage
