@@ -43,7 +43,7 @@ Complete guide for retrofitting a **2017+ facelift instrument cluster** (with th
 ## 2. Required Parts & Software
 
 **For the basic swap:**
-- 1× **2017+ Facelift Donor Cluster** (matching your transmission MT/AT and units km/h or mph)
+- 1× **2017+ Facelift Donor Cluster** matching your transmission MT/AT and units km/h or mph (Part number EU/MT = 85003CA520)
 
 **Optional for odometer mileage correction (~$15–20):**
 - **CH341A** or **CH341B** USB programmer *(the `CH341B` is the official drop-in successor with identical pinout and drivers)*
